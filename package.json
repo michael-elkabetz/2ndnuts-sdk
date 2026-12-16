@@ -1,0 +1,50 @@
+{
+  "name": "2ndnuts",
+  "version": "1.0.0",
+  "description": "Official 2ndNuts SDK, CLI and MCP server: home poker tournament prize split, blind structures, pricing and search.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "bin": {
+    "2ndnuts": "cli.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "cli.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "poker",
+    "poker-tournament",
+    "poker-league",
+    "blind-structure",
+    "payout",
+    "mcp",
+    "mcp-server",
+    "sdk",
+    "cli"
+  ],
+  "homepage": "https://www.2ndnuts.com/developers",
+  "bugs": {
+    "url": "https://github.com/michael-elkabetz/2ndnuts-sdk/issues",
+    "email": "sales@2ndnuts.com"
+  },
+  "author": "2ndNuts <sales@2ndnuts.com>",
+  "license": "MIT",
+  "mcpName": "com.2ndnuts/poker-tools",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/michael-elkabetz/2ndnuts-sdk.git"
+  }
+}
