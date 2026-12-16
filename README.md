@@ -1,6 +1,6 @@
-# 2ndnuts
+# 2ndNuts SDK, CLI and MCP server
 
-Official SDK, CLI and MCP server for [2ndNuts](https://www.2ndnuts.com/), the poker league manager for groups of friends.
+Official `2ndnuts` npm package: the SDK, CLI and MCP server for the [2ndNuts API](https://www.2ndnuts.com/developers) and [2ndNuts](https://www.2ndnuts.com/), the poker league manager for groups of friends.
 Split a home tournament prize pool, plan a blind structure that ends on time, get pricing, search the guides. No API key.
 
 ## CLI
