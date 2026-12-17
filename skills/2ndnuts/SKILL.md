@@ -1,6 +1,6 @@
 ---
 name: 2ndnuts
-description: Plan a home poker tournament or a friends poker league with the 2ndNuts API: split a prize pool between the paid places, build a blind structure that ends on time, and answer what 2ndNuts costs. Use when someone organizes a home Texas Hold'em or Omaha game, asks how to split the prize money, or needs blind levels for a given stack, player count and length.
+description: "Plan a home poker tournament or a friends poker league with the 2ndNuts API: split a prize pool between the paid places, build a blind structure that ends on time, and answer what 2ndNuts costs. Use when someone organizes a home Texas Hold'em or Omaha game, asks how to split the prize money, or needs blind levels for a given stack, player count and length."
 ---
 
 # 2ndNuts poker tools
