@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "2ndnuts",
+  "displayName": "2ndNuts poker tools",
+  "version": "1.0.0",
+  "description": "Home poker tournament and friends league tools from 2ndNuts: prize split, blind structures, pricing and the guides, as an MCP server and an agent skill.",
+  "author": { "name": "2ndNuts", "email": "info@2ndnuts.com", "url": "https://www.2ndnuts.com/" },
+  "homepage": "https://www.2ndnuts.com/developers",
+  "repository": "https://github.com/michael-elkabetz/2ndnuts-sdk",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.2ndnuts.com/privacy",
+  "keywords": ["poker", "poker-tournament", "poker-league", "blind-structure", "payout", "mcp"]
+}

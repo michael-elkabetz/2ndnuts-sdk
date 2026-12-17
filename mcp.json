@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/mcp.schema.json",
+  "mcpServers": {
+    "2ndnuts": { "type": "streamable-http", "url": "https://www.2ndnuts.com/mcp" },
+    "2ndnuts-docs": { "type": "streamable-http", "url": "https://www.2ndnuts.com/docs/mcp" }
+  }
+}
